@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/hero.png" alt="Persona Code — Cross-platform OpenTUI terminal coding client for Persona" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Bun + OpenTUI" src="https://img.shields.io/badge/Runtime-Bun%20%2B%20OpenTUI-0b0d14?style=for-the-badge&logo=bun&logoColor=fbbf24">
+  <img alt="Platforms" src="https://img.shields.io/badge/Platforms-macOS%20%C2%B7%20Linux%20%C2%B7%20Windows-0b0d14?style=for-the-badge&logoColor=38bdf8">
+  <img alt="Tools" src="https://img.shields.io/badge/Local%20Tools-16%2B-0b0d14?style=for-the-badge&logoColor=34d399">
+</p>
+
 # Persona Code
 
 Cross-platform terminal coding client for **Persona**, built on **OpenTUI + Solid** with **Persona Lumina** (and OLED True Black) branding. Runs natively on **macOS (Apple Silicon & Intel)**, **Linux (x64 & arm64)**, and **Windows (x64)**.
