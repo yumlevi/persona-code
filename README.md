@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.png" alt="Persona Code — Cross-platform OpenTUI terminal coding client for Persona" width="100%">
+  <img src="assets/hero.webp" alt="Persona Code — Cross-platform OpenTUI terminal coding client for Persona" width="100%">
 </p>
 
 <p align="center">
